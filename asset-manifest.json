@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kyrsova/static/css/main.78b5b050.css",
+    "main.js": "/kyrsova/static/js/main.ff555700.js",
+    "index.html": "/kyrsova/index.html",
+    "main.78b5b050.css.map": "/kyrsova/static/css/main.78b5b050.css.map",
+    "main.ff555700.js.map": "/kyrsova/static/js/main.ff555700.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.78b5b050.css",
+    "static/js/main.ff555700.js"
+  ]
+}
